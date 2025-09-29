@@ -24,7 +24,7 @@ A comprehensive implementation of elliptic curve cryptography primitives, protoc
 1. Clone the repository
 
 ```bash
-git clone && cd elliptic-curve-rs
+git clone https://github.com/username/elliptic-curve-rs && cd elliptic-curve-rs
 ```
 
 1. Complie the code:
