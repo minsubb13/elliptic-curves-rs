@@ -27,13 +27,13 @@ A comprehensive implementation of elliptic curve cryptography primitives, protoc
 git clone https://github.com/minsubb13/elliptic-curves-rs.git && cd elliptic-curve-rs
 ```
 
-1. Compile the code:
+2. Compile the code:
 
 ```bash
 cargo build
 ```
 
-1. Run the test
+3. Run the test
 
 ```bash
 cargo test
